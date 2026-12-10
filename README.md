@@ -52,7 +52,7 @@ npm install
 cp .env.example .env   # puis renseigner le token / les ids
 CONTENTFUL_ACCESS_TOKEN=<CMA token> \
 CONTENTFUL_ORG_ID=<org id> \
-CONTENTFUL_SPACE_ID=ovwrfri4z4es \
+CONTENTFUL_SPACE_ID=X \
 CONTENTFUL_ENV_ID=main \
 CONTENTFUL_TARGET_CT=campaignModule \
 npm run setup
