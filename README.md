@@ -70,7 +70,7 @@ Si tu n'utilises pas le script (Option A), pour chaque content type :
 2. Dans l'onglet **Sidebar** du content type, ajouter le widget « Edito Thumbnail ».
 3. Passer le champ de **liste de blocks** du parent en **vue cartes** (`entryCardsEditor`) pour que les vignettes s'affichent.
 
-## Fixture de démo (déjà créée dans `ovwrfri4z4es`)
+## Fixture de démo (déjà créée dans `X`)
 
 Un exemple fidèle aux écrans du client est en place, reproduisant l'image enfouie à 2 composants de profondeur :
 
