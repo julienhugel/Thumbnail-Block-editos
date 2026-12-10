@@ -2,10 +2,6 @@
 
 App [App Framework](https://www.contentful.com/developers/docs/extensibility/app-framework/) qui fait **remonter au premier niveau** l'image enfouie à quelques niveaux de référence dans une entrée (ex. un **block édito → composant imbriqué → Image with Focal Point → asset**) pour l'afficher comme **thumbnail** sur l'entrée parente — afin que les **cartes de référence natives** et la **liste des entrées** de Contentful la montrent, sans que l'éditeur ait à cliquer dans toute la structure.
 
-- **Emplacements** : `Entry sidebar` (résolution + sync + aperçu) + `App configuration`.
-- **Espace cible (démo)** : `ovwrfri4z4es` (environnement `main`).
-- **Stack** : Vite + React + TypeScript, `@contentful/app-sdk`, `@contentful/react-apps-toolkit`, Forma 36.
-
 ## Le problème
 
 Un « block édito » n'est identifié dans les listes et les cartes de référence que par son **nom interne**. L'image distinctive, elle, vit **plusieurs niveaux plus bas** dans des entrées imbriquées. Contentful n'affiche une vignette sur une carte **que si l'entrée possède un champ média de premier niveau** — il ne suit pas les références. Résultat : les éditeurs doivent ouvrir chaque block puis descendre dans les composants imbriqués pour voir de quelle image il s'agit.
